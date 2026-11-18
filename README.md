@@ -10,6 +10,10 @@
 Zhao Xiaoyan, Liu Xiaojuan, Mo Shijiao, Zhou Xiaofan (author names as in the article metadata). "Baseline inflammatory and metabolic indicators associated with early PD-1 inhibitor resistance in advanced cervical cancer: a retrospective cohort study". *Frontiers in Medicine* 13 (2026), article 1779898.
 DOI: [10.3389/fmed.2026.1779898](https://doi.org/10.3389/fmed.2026.1779898). Europe PMC: [PMC13033690](https://europepmc.org/article/PMC/PMC13033690).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 The values are in the supplementary file `Data_sheet_2.csv` (the article's SM2), one row per patient: `Patient_ID`, `PD1_Resistance`, `Age`, `BMI`, `FIGO_Stage`, `Histology`, `PDL1_Positive`, `Prior_Chemotherapy`, `Prior_Radiotherapy`, `NLR`, `LDH_U_L`, `Hemoglobin_g_L`, `Albumin_g_L`, `CEA_ng_mL`, `CA125_U_mL`. Rows 1 to 68 have `PD1_Resistance` = 1 and rows 69 to 140 have 0, matching the paper's groups of 68 resistant and 72 non-resistant patients. The file has no caption in the article and the text does not describe it. `Frontiers-in-Medicine-2026-PMC13033690-10.3389--fmed.2026.1779898-pd1-resistance-cervical-cancer.csv` in this repository is a copy of it.
 
@@ -153,7 +157,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declared that financial support was received for this work and/or its publication. Hebei Provincial Health Commission (grant no. 20260780)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
